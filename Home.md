@@ -5,6 +5,27 @@ Welcome to the SeleniumAuto wiki!
 # TestNG 👍 
 ![image](https://github.com/user-attachments/assets/f5efe276-183e-4a67-8202-64e4c7738bd4)
 
+
+1) Hard assertions
+2) Soft assertions
+
+Hard assertions
+----
+we can access from "Assert" class
+methods are static
+* if hard assertion failed then rest of the statements will not be executed.
+
+software assertion
+------
+we can access though "SoftAssert"  object
+
+SoftAssert sa=new SoftAssert();
+sa.assertTrue()
+
+EOM -- sa.assertAll();  //Mandatory for assert instantiate.
+
+if soft assertion got failed then rest of the statemetns still execute.
+
 Hard Assertions : 
 > 1. assertEquals – 
 > This is used to compare expected and actual values in the selenium webdriver. The assertion passes with no exception whenever the expected and actual values are same. But, if the actual and expected values are not same then assert fails with an exception and the test is marked as failed. 
@@ -43,6 +64,8 @@ Hard Assertions :
 
 > Assert.assertNotNull(object);
 ***
+
+
 
  
 # Cucumber BDD
