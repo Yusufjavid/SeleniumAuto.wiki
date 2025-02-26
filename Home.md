@@ -5,6 +5,20 @@ Welcome to the SeleniumAuto wiki!
 # TestNG 👍 
 ![image](https://github.com/user-attachments/assets/f5efe276-183e-4a67-8202-64e4c7738bd4)
 
+xml:
+
+> <?xml version="1.0" encoding="UTF-8"?>
+> <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+> <suite name="All Test Suite"><test verbose="2" preserve-order="true"
+>                                    name="C:/Users/"NAME"/IdeaProjects/SeleniumLoc1/src/test/java/org/SeleniumAuto1/TestFirstNG.java">
+>     <classes>
+>         <class name="org.SeleniumAuto1.TestFirstNG">
+>  <!--   <methods><include name="OpenApp"/>
+>     </methods>-->
+>         </class>
+> </classes>
+> </test>
+> </suite>
 
 1) Hard assertions
 2) Soft assertions
